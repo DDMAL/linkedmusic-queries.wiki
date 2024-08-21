@@ -41,3 +41,6 @@ LIMIT 10
 > ?statement ps:P1082 ?population .: Retrieves the population value from the statement.<br>
 > OPTIONAL { ?statement pq:P585 ?pointInTime . }: Optionally retrieves the point in time as a qualifier.<br>
 > OPTIONAL { ?statement prov:wasDerivedFrom ?referenceNode . ?referenceNode pr:P854 ?referenceUrl . }: Optionally retrieves the reference URL.<br>
+
+### The Query Result
+![image](https://github.com/user-attachments/assets/360b034f-b2b5-4ac5-83e2-c46245d42e1c)
