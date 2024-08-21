@@ -31,3 +31,13 @@ LIMIT 10
 > pr: for references.
 > prov: for provenance information.
 
+#### 2. SELECT ?population ?pointInTime ?referenceUrl: Specifies the variables to retrieve.
+> ?population: The population value.
+> ?pointInTime: The point in time as a qualifier.
+> ?referenceUrl: The reference URL.
+
+#### 3. WHERE: Specifies the pattern to match in the data.
+> wd:Q183 p:P1082 ?statement .: Finds the statement about the population of Germany (Q183).
+> ?statement ps:P1082 ?population .: Retrieves the population value from the statement.
+> OPTIONAL { ?statement pq:P585 ?pointInTime . }: Optionally retrieves the point in time as a qualifier.
+> OPTIONAL { ?statement prov:wasDerivedFrom ?referenceNode . ?referenceNode pr:P854 ?referenceUrl . }: Optionally retrieves the reference URL.
