@@ -23,21 +23,21 @@ LIMIT 10
 
 ### Explanation
 #### 1. PREFIX: Defines common prefixes used in the query.
-> wd: for Wikidata entities.
-> wdt: for direct properties in Wikidata.
-> p: for properties in the context of statements.
-> ps: for the main value of a statement.
-> pq: for qualifiers.
-> pr: for references.
-> prov: for provenance information.
+> wd: for Wikidata entities.<br>
+> wdt: for direct properties in Wikidata.<br>
+> p: for properties in the context of statements.<br>
+> ps: for the main value of a statement.<br>
+> pq: for qualifiers.<br>
+> pr: for references.<br>
+> prov: for provenance information.<br>
 
 #### 2. SELECT ?population ?pointInTime ?referenceUrl: Specifies the variables to retrieve.
-> ?population: The population value.
-> ?pointInTime: The point in time as a qualifier.
-> ?referenceUrl: The reference URL.
+> ?population: The population value.<br>
+> ?pointInTime: The point in time as a qualifier.<br>
+> ?referenceUrl: The reference URL.<br>
 
 #### 3. WHERE: Specifies the pattern to match in the data.
-> wd:Q183 p:P1082 ?statement .: Finds the statement about the population of Germany (Q183).
-> ?statement ps:P1082 ?population .: Retrieves the population value from the statement.
-> OPTIONAL { ?statement pq:P585 ?pointInTime . }: Optionally retrieves the point in time as a qualifier.
-> OPTIONAL { ?statement prov:wasDerivedFrom ?referenceNode . ?referenceNode pr:P854 ?referenceUrl . }: Optionally retrieves the reference URL.
+> wd:Q183 p:P1082 ?statement .: Finds the statement about the population of Germany (Q183).<br>
+> ?statement ps:P1082 ?population .: Retrieves the population value from the statement.<br>
+> OPTIONAL { ?statement pq:P585 ?pointInTime . }: Optionally retrieves the point in time as a qualifier.<br>
+> OPTIONAL { ?statement prov:wasDerivedFrom ?referenceNode . ?referenceNode pr:P854 ?referenceUrl . }: Optionally retrieves the reference URL.<br>
