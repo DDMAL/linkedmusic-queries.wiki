@@ -1,4 +1,5 @@
 For example, calculate the distance between two places.
+### 1. A Mathematical Method
 * Example RDF:
 ```
 @prefix ex: <http://example.org/places#> .
@@ -50,3 +51,5 @@ WHERE {
 }
 ```
 * After execution, the result is: 3935745.6136397374794 meters.
+
+### 2. A Mathematical Method
