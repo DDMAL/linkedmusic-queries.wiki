@@ -59,11 +59,11 @@ WHERE {
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix geo: <http://www.opengis.net/ont/geosparql#> .
 
-ex:Guangzhou a geo:Feature ;
+ex:New_York a geo:Feature ;
     rdfs:label "New York" #(纽约);
     geo:geometry "POINT(-74.005974 40.712776)"^^geo:wktLiteral .
 
-ex:Shenzhen a geo:Feature ;
+ex:Los_Angeles a geo:Feature ;
     rdfs:label "Los Angeles" #(洛杉矶) ;
     geo:geometry "POINT(-118.243683 34.052235)"^^geo:wktLiteral . 
 ```
