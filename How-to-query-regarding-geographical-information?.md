@@ -52,4 +52,16 @@ WHERE {
 ```
 * After execution, the result is: 3935745.6136397374794 meters.
 
-### 2. A Mathematical Method
+### 2. Using `bif:st_distance` function
+* Example RDF:
+@prefix ex: <http://example.org/places#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+
+ex:Guangzhou a geo:Feature ;
+    rdfs:label "广州市" ;
+    geo:geometry "POINT(113.264385 23.129112)"^^geo:wktLiteral .
+
+ex:Shenzhen a geo:Feature ;
+    rdfs:label "深圳市" ;
+    geo:geometry "POINT(114.057868 22.543099)"^^geo:wktLiteral . 
