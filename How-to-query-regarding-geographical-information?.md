@@ -78,4 +78,4 @@ geo:geometry ?geo1 .
 geo:geometry ?geo2 .
 }
 ```
-* After execution, the result is: .
+* After execution, the result is: 3933.5437028006244873 kilometers.
