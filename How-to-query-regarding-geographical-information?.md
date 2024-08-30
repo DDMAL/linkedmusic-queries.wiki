@@ -54,14 +54,17 @@ WHERE {
 
 ### 2. Using `bif:st_distance` function
 * Example RDF:
+```
 @prefix ex: <http://example.org/places#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix geo: <http://www.opengis.net/ont/geosparql#> .
 
 ex:Guangzhou a geo:Feature ;
-    rdfs:label "广州市" ;
-    geo:geometry "POINT(113.264385 23.129112)"^^geo:wktLiteral .
+    rdfs:label "纽约" (New York);
+    geo:geometry "POINT(-74.005974 40.712776)"^^geo:wktLiteral .
 
 ex:Shenzhen a geo:Feature ;
-    rdfs:label "深圳市" ;
-    geo:geometry "POINT(114.057868 22.543099)"^^geo:wktLiteral . 
+    rdfs:label "洛杉矶" (Los Angeles) ;
+    geo:geometry "POINT(-118.243683 34.052235)"^^geo:wktLiteral . 
+```
+* SPARQL for Virtuoso:
