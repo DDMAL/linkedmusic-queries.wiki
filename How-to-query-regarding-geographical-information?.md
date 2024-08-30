@@ -60,11 +60,22 @@ WHERE {
 @prefix geo: <http://www.opengis.net/ont/geosparql#> .
 
 ex:Guangzhou a geo:Feature ;
-    rdfs:label "纽约" (New York);
+    rdfs:label "New York" #(纽约);
     geo:geometry "POINT(-74.005974 40.712776)"^^geo:wktLiteral .
 
 ex:Shenzhen a geo:Feature ;
-    rdfs:label "洛杉矶" (Los Angeles) ;
+    rdfs:label "Los Angeles" #(洛杉矶) ;
     geo:geometry "POINT(-118.243683 34.052235)"^^geo:wktLiteral . 
 ```
 * SPARQL for Virtuoso:
+```
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+SELECT ?geo1 ?geo2 (bif:st_distance(?geo1, ?geo2)) 
+WHERE {
+     ?s1 rdfs:label "New York" ; 
+geo:geometry ?geo1 .
+     ?s2 rdfs:label "Los Angeles" ; 
+geo:geometry ?geo2 .
+}
+```
+* After execution, the result is: .
