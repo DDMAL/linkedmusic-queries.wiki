@@ -1,0 +1,1 @@
+A reference book for SPARQL can be:"Learning SPARQL" released by O'REILLY.
