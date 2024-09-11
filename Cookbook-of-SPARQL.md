@@ -10,3 +10,5 @@ PREFIX example: <http://example.org/ontology/>
             owl:unionOf ?UnionList .
 ?UnionList rdf:rest*/rdf:first example:SomeClass .# This is to to traverse RDF lists and check if "example:SomeClass" is included in the list, regardless of its position.  
 ```
+- The basic principle of using 'UNION':
+`{} UNION {}` --make sure the two parts conjuncted by `UNION` be "braced"
