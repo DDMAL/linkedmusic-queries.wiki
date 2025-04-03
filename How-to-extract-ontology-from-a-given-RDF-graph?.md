@@ -1,4 +1,4 @@
-Refer to https://github.com/DDMAL/linkedmusic-queries/issues/30
+Refer to https://github.com/DDMAL/linkedmusic-queries/issues/30 and https://github.com/DDMAL/linkedmusic-queries/issues/31(important)
 
 * Why do we need ontology?
 
