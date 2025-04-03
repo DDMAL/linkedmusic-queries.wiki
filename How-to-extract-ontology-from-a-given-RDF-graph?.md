@@ -1,6 +1,12 @@
+Refer to https://github.com/DDMAL/linkedmusic-queries/issues/30
+
 * Why do we need ontology?
 
-Because it's useful as a context for prompting LLMs to convert a natural language question to SPARQL (NLQ2SPARQL).
+Because it's useful as a context for prompting LLMs to convert a natural language question to SPARQL (NLQ2SPARQL)
+
+* What is the essence of needing an ontology?
+
+It's needing a schema or framework to profile the structure of the RDF graph
 
 * In what occasions can we extract ontology from a given RDF graph?
 
