@@ -1,4 +1,4 @@
-* Why we need ontology?
+* Why do we need ontology?
 
 Because it's useful as a context for prompting LLMs to convert a natural language question to SPARQL (NLQ2SPARQL).
 
